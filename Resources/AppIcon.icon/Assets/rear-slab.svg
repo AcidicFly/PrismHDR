@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="rearFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="55%" stop-color="#DCE8F8" stop-opacity="0.035"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="rearRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#D8E8FA" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(476.00, 536.00) rotate(-12)">
+    <rect x="-284" y="-306" width="568" height="612" rx="134" ry="134" fill="url(#rearFill)"/>
+    <rect x="-280" y="-302" width="560" height="604" rx="130" ry="130" fill="none" stroke="url(#rearRim)" stroke-width="7.5"/>
+  </g>
+</svg>

@@ -1,0 +1,111 @@
+{
+  "fill-specializations" : [
+    {
+      "value" : {
+        "linear-gradient" : [
+          "display-p3:0.13610,0.14842,0.18469,1.00000",
+          "display-p3:0.02825,0.03120,0.04207,1.00000"
+        ],
+        "orientation" : {
+          "start" : {
+            "x" : 0.0,
+            "y" : 0.0
+          },
+          "stop" : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        }
+      }
+    },
+    {
+      "appearance" : "dark",
+      "value" : {
+        "linear-gradient" : [
+          "display-p3:0.12500,0.13700,0.17200,1.00000",
+          "display-p3:0.02400,0.02700,0.03700,1.00000"
+        ],
+        "orientation" : {
+          "start" : {
+            "x" : 0.0,
+            "y" : 0.0
+          },
+          "stop" : {
+            "x" : 1.0,
+            "y" : 1.0
+          }
+        }
+      }
+    }
+  ],
+  "groups" : [
+    {
+      "blur-material" : 0.02,
+      "layers" : [
+        {
+          "blend-mode" : "normal",
+          "glass" : true,
+          "image-name" : "front-slab.svg",
+          "name" : "Front Quartz Slab",
+          "opacity" : 0.44
+        }
+      ],
+      "lighting" : "individual",
+      "name" : "Hero Liquid Glass Slab",
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.50
+      },
+      "specular" : true,
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.90
+      }
+    },
+    {
+      "layers" : [
+        {
+          "blend-mode" : "plus-lighter",
+          "glass" : false,
+          "image-name" : "optical-beam.png",
+          "name" : "Anamorphic Optical Beam"
+        }
+      ],
+      "name" : "Optical Beam",
+      "shadow" : {
+        "kind" : "none",
+        "opacity" : 0.0
+      },
+      "specular" : false,
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0.5
+      }
+    },
+    {
+      "layers" : [
+        {
+          "blend-mode" : "normal",
+          "glass" : false,
+          "image-name" : "rear-slab.svg",
+          "name" : "Rear Etched Quartz Slab"
+        }
+      ],
+      "name" : "Rear Quartz Slab",
+      "shadow" : {
+        "kind" : "none",
+        "opacity" : 0.0
+      },
+      "specular" : false,
+      "translucency" : {
+        "enabled" : false,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "squares" : [
+      "macOS"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="frontQuartz" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DCE8FA" stop-opacity="0.72"/>
+      <stop offset="46%" stop-color="#586A85" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#9EB8DA" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="frontRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="50%" stop-color="#A8C8EC" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#E6F4FF" stop-opacity="0.78"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(528.00, 504.00) rotate(8)">
+    <rect x="-334" y="-342" width="668" height="684" rx="146" ry="146" fill="url(#frontQuartz)"/>
+    <rect x="-331" y="-339" width="662" height="678" rx="143" ry="143" fill="none" stroke="url(#frontRim)" stroke-width="6.5"/>
+  </g>
+</svg>
